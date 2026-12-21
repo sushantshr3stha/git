@@ -4,5 +4,5 @@ int main(){
     printf("enter a and b");
     scanf("%d %d",&a, &b);
     int c = a+b;
-    printf("the sum of a and b is: ",c);
+    printf("the sum of a and b is: %d",c);
 }
